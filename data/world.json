@@ -1,0 +1,249 @@
+{
+  "player": {
+    "start_room": "hangar",
+    "max_hp": 24
+  },
+  "goal": {
+    "room_id": "core",
+    "item_id": "override key",
+    "enemy_id": "tyrant"
+  },
+  "items": [
+    {
+      "id": "pulse sidearm",
+      "name": "pulse sidearm",
+      "description": "A compact emergency blaster from the scout mech's cockpit locker.",
+      "kind": "ranged_weapon",
+      "body_slot": "none",
+      "heal": 0,
+      "hp_bonus": 0,
+      "ranged_damage": 4,
+      "ranged_effective_distance": 3,
+      "melee_damage": 0,
+      "cooldown_turns": 0
+    },
+    {
+      "id": "repair kit",
+      "name": "repair kit",
+      "description": "A field canister that reseals torn armor plates.",
+      "kind": "consumable",
+      "body_slot": "none",
+      "heal": 8,
+      "hp_bonus": 0,
+      "ranged_damage": 0,
+      "ranged_effective_distance": 0,
+      "melee_damage": 0,
+      "cooldown_turns": 0
+    },
+    {
+      "id": "scrap carbine",
+      "name": "scrap carbine",
+      "description": "A light rifle built from scavenged rails and battery cells.",
+      "kind": "ranged_weapon",
+      "body_slot": "none",
+      "heal": 0,
+      "hp_bonus": 0,
+      "ranged_damage": 5,
+      "ranged_effective_distance": 3,
+      "melee_damage": 0,
+      "cooldown_turns": 0
+    },
+    {
+      "id": "plasma cutter",
+      "name": "plasma cutter",
+      "description": "A chassis-mounted industrial blade already bolted onto your mech.",
+      "kind": "melee_weapon",
+      "body_slot": "none",
+      "heal": 0,
+      "hp_bonus": 0,
+      "ranged_damage": 0,
+      "ranged_effective_distance": 0,
+      "melee_damage": 10,
+      "cooldown_turns": 3
+    },
+    {
+      "id": "visor cluster",
+      "name": "visor cluster",
+      "description": "A targeting headpiece that stabilizes ranged tracking.",
+      "kind": "body_part",
+      "body_slot": "head",
+      "heal": 0,
+      "hp_bonus": 2,
+      "ranged_damage": 1,
+      "ranged_effective_distance": 4,
+      "melee_damage": 0,
+      "cooldown_turns": 0
+    },
+    {
+      "id": "servo arm",
+      "name": "servo arm",
+      "description": "A mech limb with reinforced pistons and armored plating.",
+      "kind": "body_part",
+      "body_slot": "arm",
+      "heal": 0,
+      "hp_bonus": 4,
+      "ranged_damage": 0,
+      "ranged_effective_distance": 0,
+      "melee_damage": 2,
+      "cooldown_turns": 0
+    },
+    {
+      "id": "stability legs",
+      "name": "stability legs",
+      "description": "A lower chassis module with shock absorbers and long-stride actuators.",
+      "kind": "body_part",
+      "body_slot": "legs",
+      "heal": 0,
+      "hp_bonus": 3,
+      "ranged_damage": 0,
+      "ranged_effective_distance": 0,
+      "melee_damage": 1,
+      "cooldown_turns": 0
+    },
+    {
+      "id": "reactor core",
+      "name": "reactor core",
+      "description": "A compact core with surplus power shielding the cockpit frame.",
+      "kind": "body_part",
+      "body_slot": "core",
+      "heal": 0,
+      "hp_bonus": 7,
+      "ranged_damage": 0,
+      "ranged_effective_distance": 0,
+      "melee_damage": 0,
+      "cooldown_turns": 0
+    },
+    {
+      "id": "rail repeater",
+      "name": "rail repeater",
+      "description": "A heavier mech-grade repeater with stable output at range.",
+      "kind": "ranged_weapon",
+      "body_slot": "none",
+      "heal": 0,
+      "hp_bonus": 0,
+      "ranged_damage": 6,
+      "ranged_effective_distance": 4,
+      "melee_damage": 0,
+      "cooldown_turns": 0
+    },
+    {
+      "id": "override key",
+      "name": "override key",
+      "description": "A reactor authorization shard taken from the command vault.",
+      "kind": "quest",
+      "body_slot": "none",
+      "heal": 0,
+      "hp_bonus": 0,
+      "ranged_damage": 0,
+      "ranged_effective_distance": 0,
+      "melee_damage": 0,
+      "cooldown_turns": 0
+    }
+  ],
+  "enemies": [
+    {
+      "id": "drone",
+      "name": "scrap drone",
+      "description": "A jittery scavenger shell sweeps the corridor with a cutting beam.",
+      "kind": "organic",
+      "size": 1,
+      "hp": 9,
+      "ranged_damage": 3,
+      "ranged_effective_distance": 2,
+      "melee_damage": 0,
+      "melee_cooldown_turns": 0,
+      "repair_amount": 0,
+      "repair_charges": 0,
+      "start_distance": 3,
+      "drops": ["scrap carbine", "visor cluster"],
+      "defeat_text": "The scrap drone bursts into sparks and leaves the passage clear."
+    },
+    {
+      "id": "sentry",
+      "name": "vault sentry",
+      "description": "A heavy sentry braces behind a riot shield and guards the storage vault.",
+      "kind": "mech",
+      "size": 1,
+      "hp": 16,
+      "ranged_damage": 4,
+      "ranged_effective_distance": 3,
+      "melee_damage": 7,
+      "melee_cooldown_turns": 4,
+      "repair_amount": 4,
+      "repair_charges": 1,
+      "start_distance": 4,
+      "drops": ["servo arm", "repair kit"],
+      "defeat_text": "The vault sentry collapses, exposing a cache of military salvage."
+    },
+    {
+      "id": "tyrant",
+      "name": "tyrant mech",
+      "description": "The bunker warlord rises from the reactor cradle, all steel and furnace light.",
+      "kind": "mech",
+      "size": 3,
+      "hp": 30,
+      "ranged_damage": 6,
+      "ranged_effective_distance": 4,
+      "melee_damage": 10,
+      "melee_cooldown_turns": 6,
+      "repair_amount": 6,
+      "repair_charges": 1,
+      "start_distance": 5,
+      "drops": ["rail repeater", "reactor core", "stability legs"],
+      "defeat_text": "The tyrant mech falls against the reactor housing. The command console is finally within reach."
+    }
+  ],
+  "rooms": [
+    {
+      "id": "hangar",
+      "name": "Collapsed Hangar",
+      "description": "Your scout mech stands in a dead maintenance cradle. Cold light leaks through the cracked roof. An emergency sidearm and a repair kit still hang from the cockpit rack.",
+      "exits": {
+        "north": "corridor"
+      },
+      "items": ["pulse sidearm", "repair kit"]
+    },
+    {
+      "id": "corridor",
+      "name": "Service Corridor",
+      "description": "Narrow service rails run along the wall. Burn marks and torn cables show where scavengers have been feeding.",
+      "exits": {
+        "south": "hangar",
+        "east": "storage",
+        "north": "foundry"
+      },
+      "items": [],
+      "enemy_id": "drone"
+    },
+    {
+      "id": "storage",
+      "name": "Parts Storage",
+      "description": "Stacked lockers line the chamber. The crate that once held a plasma cutter is empty, but other salvage still litters the shelves.",
+      "exits": {
+        "west": "corridor"
+      },
+      "items": []
+    },
+    {
+      "id": "foundry",
+      "name": "Command Foundry",
+      "description": "The bunker once printed war machines here. The air tastes like iron dust, and a sealed console box glows beside the furnace track.",
+      "exits": {
+        "south": "corridor",
+        "north": "core"
+      },
+      "items": ["override key"],
+      "enemy_id": "sentry"
+    },
+    {
+      "id": "core",
+      "name": "Reactor Core",
+      "description": "A circular platform surrounds the reactor well. Control pylons ring the chamber, waiting for an override they no longer deserve.",
+      "exits": {
+        "south": "foundry"
+      },
+      "items": [],
+      "enemy_id": "tyrant"
+    }
+  ]
+}
